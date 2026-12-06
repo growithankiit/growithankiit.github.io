@@ -1,12 +1,9 @@
 <!doctype html>
 <html lang="en">
 <head>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NTL3VPCF"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NTL3VPCF');</script>
+<!-- End Google Tag Manager -->
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -44,6 +41,7 @@ label{display:block;font-weight:600;font-size:14.5px;margin:14px 0 6px;color:var
 </style>
 </head>
 <body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NTL3VPCF" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <header class="top"><div class="wrap">
 <a class="mark" href="/" aria-label="Ankeet Bahety, home"><b>Ankeet Bahety</b><span>Insurance, mutual funds and loans</span></a>
 <nav class="nav" aria-label="Main"><a class="l" href="/#services">Services</a><a class="l" href="/#tools">Tools</a><a class="l" href="/testimonials.html">Testimonials</a><a class="l" href="/updates.html">Updates</a><a class="l" href="/#questions">Questions</a><a class="btn btn-ink" href="/#start">Get started</a></nav>
@@ -52,8 +50,9 @@ label{display:block;font-weight:600;font-size:14.5px;margin:14px 0 6px;color:var
 <p class="crumb"><a href="/">Home</a> / Testimonials</p>
 <h1>What clients say</h1>
 <p class="lede">Every review below was confirmed with the client, who agreed to have it published. Names are shown as the client chose.</p>
-<div id="filters" class="filters" role="group" aria-label="Filter reviews by topic"></div>
-<section id="list" class="grid" aria-live="polite"><p class="empty">Loading reviews…</p></section>
+<div id="filters" class="filters" role="group" aria-label="Filter reviews by topic"><button type="button" class="chip on" data-cat="all">All (2)</button><button type="button" class="chip" data-cat="buying">Help buying insurance (2)</button><button type="button" class="chip" data-cat="parents">Insurance for my parents (2)</button><button type="button" class="chip" data-cat="term">Term or life insurance (1)</button><button type="button" class="chip" data-cat="claims">Claim support (2)</button><button type="button" class="chip" data-cat="motor">Motor insurance (1)</button><button type="button" class="chip" data-cat="invest">SIPs and mutual funds (1)</button></div>
+<section id="list" class="grid" aria-live="polite"><figure class="card"><blockquote>Navigating insurance can be overwhelming but Ankeet makes it extremely easy as he is very hands-on and prompt in not only suggesting policies but actually providing full support at the time of claim processing. Truly grateful to have him as our family insurance advisor.</blockquote><figcaption><strong>Rishab Bhuwalka</strong><span>Help buying insurance, Insurance for my parents, Claim support · Mumbai</span><span>Nov 2026</span></figcaption></figure><figure class="card"><blockquote>Getting superlative response and service from Ankeet bahety. Recommended for future business. Easily reachable anytime 😊</blockquote><figcaption><strong>Nikhil Bhagat</strong><span>Help buying insurance, Insurance for my parents, Term or life insurance, Claim support, Motor insurance, SIPs and mutual funds · Kolkata</span><span>Nov 2026</span></figcaption></figure></section>
+<script type="application/json" id="tdata">[{"name":"Rishab Bhuwalka","city":"Mumbai","category":["buying","parents","claims"],"quote":"Navigating insurance can be overwhelming but Ankeet makes it extremely easy as he is very hands-on and prompt in not only suggesting policies but actually providing full support at the time of claim processing. Truly grateful to have him as our family insurance advisor.","date":"Nov 2026","verified":true,"consent":true},{"name":"Nikhil Bhagat","city":"Kolkata","category":["buying","parents","term","claims","motor","invest"],"quote":"Getting superlative response and service from Ankeet bahety. Recommended for future business. Easily reachable anytime 😊","date":"Nov 2026","verified":true,"consent":true}]</script>
 
 <section class="how"><strong>How reviews are verified</strong>
 <p>Each review is matched to a real client of mine, the client confirms the wording and gives permission, and only then does it go live. I never write, edit the meaning of, or pay for reviews.</p></section>
@@ -98,14 +97,16 @@ label{display:block;font-weight:600;font-size:14.5px;margin:14px 0 6px;color:var
 <script src="/testimonials.js"></script>
 <script>
 (function(){
-  var list=document.getElementById('list'),data=[];
-  fetch('/testimonials.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():[]}).catch(function(){return []})
-    .then(function(d){
-      data=d;var f=document.getElementById('filters');f.innerHTML=Testimonials.filtersHtml(d);
+  var list=document.getElementById('list'),f=document.getElementById('filters'),data=[];
+  try{data=JSON.parse(document.getElementById('tdata').textContent)||[]}catch(e){}
+  f.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;
+    [].forEach.call(f.querySelectorAll('.chip'),function(c){c.classList.toggle('on',c===b)});
+    list.innerHTML=Testimonials.render(data,b.getAttribute('data-cat'))});
+  /* The live list wins whenever it loads, even if empty, so withdrawn reviews disappear; on a failed load the embedded copy stays. */
+  fetch('/testimonials.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})
+    .then(function(d){if(!Array.isArray(d))return;
+      data=d;f.innerHTML=Testimonials.filtersHtml(d);
       list.innerHTML=Testimonials.render(d,'all');
-      f.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;
-        [].forEach.call(f.querySelectorAll('.chip'),function(c){c.classList.toggle('on',c===b)});
-        list.innerHTML=Testimonials.render(data,b.getAttribute('data-cat'))});
     });
   function msg(){
     var g=function(i){return document.getElementById(i).value.trim()};
@@ -125,5 +126,6 @@ label{display:block;font-weight:600;font-size:14.5px;margin:14px 0 6px;color:var
     location.href='mailto:insurance@ankeetbahety.in?subject='+encodeURIComponent('Testimonial')+'&body='+encodeURIComponent(msg())});
 })();
 </script>
+<script src="/track.js" defer></script>
 </body>
 </html>

@@ -1,12 +1,9 @@
 <!doctype html>
 <html lang="en">
 <head>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NTL3VPCF"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NTL3VPCF');</script>
+<!-- End Google Tag Manager -->
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -319,6 +316,7 @@ input:focus,select:focus{outline:3px solid var(--brass);outline-offset:1px;borde
 }
 .hub .err:empty{display:none}
 .hub .fields{gap:18px 16px}
+.reviews{padding:56px 0}.reviews h2{margin-bottom:24px}.rv-grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}.rv{margin:0;background:var(--white);border:1px solid var(--line);border-radius:6px;padding:24px}.rv blockquote{margin:0 0 14px;font-family:var(--serif);font-size:1.15rem;line-height:1.5;color:var(--ink)}.rv figcaption{font-size:15px;color:var(--muted)}.rv figcaption strong{display:block;color:var(--text)}.reviews .more{margin-top:20px}
 </style>
 <script type="application/ld+json">
 {
@@ -487,6 +485,7 @@ html.js .svc-row li{color:#EAF3F2}html.js .svc-row li::before{background:var(--b
 <script>document.documentElement.className+=" js"</script>
 </head>
 <body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NTL3VPCF" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <header class="top">
   <div class="wrap">
@@ -538,7 +537,7 @@ html.js .svc-row li{color:#EAF3F2}html.js .svc-row li::before{background:var(--b
 
 <section class="hub" id="start">
   <div class="wrap">
-    <p class="promo"><b>Dev Deepawali and Guru Nanak Jayanti offer:</b> free policy review, on now. <a href="#start" data-open="quote" data-topic="Reviewing my current policies">Ask for yours</a></p>
+    <p class="promo"><b>Year-end policy check:</b> a free review of your health, life and motor cover before renewals, till 31 December. <a href="#start" data-open="quote" data-topic="Reviewing my current policies">Ask for yours</a></p>
     <div class="intro">
       <h2>Start here. Tell me what you need.</h2>
       <p class="sub">Choose what you want to do, fill in a few details and send. I read every request myself and reply personally. The review is free, and premiums are always paid straight to the insurer, never to me.</p>
@@ -558,6 +557,7 @@ html.js .svc-row li{color:#EAF3F2}html.js .svc-row li::before{background:var(--b
 <div><b>Client reviews</b><span><a href="testimonials.html">Read what clients say</a></span></div>
 </div></div></section>
 <script>try{document.getElementById('yrs').textContent=Math.max(1,new Date().getFullYear()-2020)}catch(e){}</script>
+<section class="reviews" id="reviews" aria-labelledby="rv-h"><div class="wrap"><h2 id="rv-h">What clients say</h2><div class="rv-grid"><figure class="rv"><blockquote>Navigating insurance can be overwhelming but Ankeet makes it extremely easy as he is very hands-on and prompt in not only suggesting policies but actually providing full support at the time of claim processing. Truly grateful to have him as our family insurance advisor.</blockquote><figcaption><strong>Rishab Bhuwalka</strong>Mumbai</figcaption></figure><figure class="rv"><blockquote>Getting superlative response and service from Ankeet bahety. Recommended for future business. Easily reachable anytime 😊</blockquote><figcaption><strong>Nikhil Bhagat</strong>Kolkata</figcaption></figure></div><p class="more"><a href="testimonials.html">Read all client reviews</a></p></div></section>
 <section id="services">
   <div class="wrap">
     <div class="intro">
@@ -573,7 +573,7 @@ html.js .svc-row li{color:#EAF3F2}html.js .svc-row li::before{background:var(--b
       <div class="svc-row">
         <h3>Life insurance</h3>
         <div><p class="what">A simple way to protect the people who depend on you, with cover sized to your income and loans.</p>
-        <ul><li>Term insurance, for earning members and homemakers</li><li>Term with return of premium</li><li>Pension plans</li><li>Endowment and whole life plans</li><li>Children's education plans</li></ul><p class="ask"><a href="#start" data-open="quote" data-topic="Life or term insurance">Get a quote for life insurance</a> · <a href="term-insurance.html">More about life insurance</a></p></div>
+        <ul><li>Term insurance, for earning members and homemakers</li><li>Term with return of premium</li><li>Pension plans</li><li>Endowment and whole life plans</li><li>Children's education plans</li></ul><p class="ask"><a href="#start" data-open="quote" data-topic="Life or term insurance">Get a quote for life insurance</a> · <a href="term-insurance.html">More about term and life insurance</a></p></div>
       </div>
       <div class="svc-row">
         <h3>Motor insurance</h3>
@@ -805,7 +805,7 @@ html.js .svc-row li{color:#EAF3F2}html.js .svc-row li::before{background:var(--b
     if(n>=1e5){var l=n/1e5;return '\u20B9'+(Math.round(l*10)/10).toString()+' lakh';}
     return '\u20B9'+n.toLocaleString('en-IN');
   }
-  function openWA(text){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(text),'_blank','noopener');}
+  function openWA(text){try{(window.dataLayer=window.dataLayer||[]).push({event:'tool_lead',channel:'wa'});}catch(e){}window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(text),'_blank','noopener');}
   function esc(t){return String(t).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
 
   /* ---- term plan check ---- */
@@ -1176,6 +1176,7 @@ html.js .svc-row li{color:#EAF3F2}html.js .svc-row li::before{background:var(--b
     if(!validate(T,d)) return;
     busy=true; setTimeout(function(){busy=false;},4000);
     var text=message(T,d);
+    try{(window.dataLayer=window.dataLayer||[]).push({event:'lead_sent',form_type:T.id,channel:channel});}catch(e){}
     var saved=post(T,d,text);
     if(channel==='direct'){}
     else if(channel==='wa'){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(text),'_blank','noopener');}
@@ -1189,7 +1190,7 @@ html.js .svc-row li{color:#EAF3F2}html.js .svc-row li::before{background:var(--b
     h+='<p>'+(channel==='direct'?'I read every request myself and will call or WhatsApp you on '+esc(d.phone)+'.':channel==='wa'?'WhatsApp should have opened with your details filled in. Press send there so the message reaches me.':'Your email app should have opened with your details filled in. Press send there so the message reaches me.')+'</p>';
     h+='<ul class="sum"><li><span>Name</span><span>'+esc(d.name)+'</span></li><li><span>Mobile</span><span>'+esc(d.phone)+'</span></li>'+d.rows.map(function(r){return '<li><span>'+esc(r[0])+'</span><span>'+esc(r[1])+'</span></li>';}).join('')+'</ul>';
     h+='<p class="state" id="st-'+T.id+'"></p>';
-    h+='<div class="acts"><a class="btn btn-primary" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(text)+'">Open WhatsApp again</a><button type="button" class="btn btn-line" data-again="'+T.id+'">Make another request</button></div></div>';
+    h+='<div class="acts"><button type="button" class="btn btn-primary" data-wa="'+esc(encodeURIComponent(text))+'">Open WhatsApp again</button><button type="button" class="btn btn-line" data-again="'+T.id+'">Make another request</button></div></div>';
     box.innerHTML=h; box.hidden=false; form.hidden=true;
     var pay=box.parentNode.querySelector('.pay'); if(pay){pay.hidden=false;}
     var s=$('st-'+T.id);
@@ -1201,6 +1202,8 @@ html.js .svc-row li{color:#EAF3F2}html.js .svc-row li::before{background:var(--b
     var dn=box.firstChild; if(dn&&dn.focus){dn.focus({preventScroll:true});}
   }
   panelsEl.addEventListener('click',function(e){
+    var w=e.target.closest('[data-wa]');
+    if(w){try{(window.dataLayer=window.dataLayer||[]).push({event:'whatsapp_click',page_path:location.pathname});}catch(x){}window.open('https://wa.me/'+WA+'?text='+w.getAttribute('data-wa'),'_blank','noopener');return;}
     var s=e.target.closest('[data-send]');
     if(s){var f=s.closest('form'); var T=byId(f.id.slice(2)); send(T,s.getAttribute('data-send')); return;}
     var a=e.target.closest('[data-again]');
@@ -1222,5 +1225,6 @@ html.js .svc-row li{color:#EAF3F2}html.js .svc-row li::before{background:var(--b
 function tg(x){var o=x.classList.contains("open");c.forEach(function(y){y.classList.remove("open")});if(!o)x.classList.add("open")}
 c.forEach(function(x){x.setAttribute("tabindex","0");x.addEventListener("click",function(e){if(e.target.closest("a"))return;tg(x)});x.addEventListener("keydown",function(e){if((e.key==="Enter"||e.key===" ")&&e.target===x){e.preventDefault();tg(x)}})});})();
 </script>
+<script src="/track.js" defer></script>
 </body>
 </html>
