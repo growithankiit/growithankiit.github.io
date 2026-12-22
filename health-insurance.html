@@ -309,6 +309,7 @@ input:focus,select:focus{outline:3px solid var(--brass);outline-offset:1px;borde
 }
 .hub .err:empty{display:none}
 .hub .fields{gap:18px 16px}
+.byline{color:var(--muted);font-size:.95rem;margin:-4px 0 14px}.art .related{margin-top:28px;color:var(--muted)}
 </style>
 <style>
 .art{padding:120px 0 72px}.art .wrap{max-width:760px}.art h1{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;margin:10px 0 18px;text-wrap:balance}
@@ -325,19 +326,81 @@ input:focus,select:focus{outline:3px solid var(--brass);outline-offset:1px;borde
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
- "@type": "Service",
- "name": "Health insurance, explained before you buy",
- "description": "Family floater, senior citizen, top-up and group health insurance from several insurers, with waiting periods, room-rent limits and exclusions explained before you buy. Pan India, based in Kolkata.",
- "provider": {
-  "@type": "InsuranceAgency",
-  "name": "Ankeet Bahety",
-  "url": "https://ankeetbahety.in/"
- },
- "areaServed": {
-  "@type": "Country",
-  "name": "India"
- },
- "url": "https://ankeetbahety.in/health-insurance.html"
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://ankeetbahety.in/health-insurance.html#page",
+   "url": "https://ankeetbahety.in/health-insurance.html",
+   "name": "Health insurance, explained before you buy",
+   "inLanguage": "en-IN",
+   "dateModified": "2026-12-23",
+   "author": {
+    "@type": "Person",
+    "name": "Ankeet Bahety",
+    "url": "https://ankeetbahety.in/#about"
+   }
+  },
+  {
+   "@type": "Service",
+   "name": "Health insurance, explained before you buy",
+   "description": "Family floater, senior citizen, top-up and group health insurance from several insurers, with waiting periods, room-rent limits and exclusions explained before you buy. Pan India, based in Kolkata.",
+   "provider": {
+    "@type": "InsuranceAgency",
+    "name": "Ankeet Bahety",
+    "url": "https://ankeetbahety.in/"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "India"
+   },
+   "url": "https://ankeetbahety.in/health-insurance.html"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is a waiting period in health insurance?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is the time after you buy a policy before some treatments are covered. Most illnesses are covered after 30 days and accidents from day one. Specific illnesses and pre-existing diseases have longer waiting periods, up to three years under current IRDAI rules. Your policy wording gives the exact periods."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is a room-rent limit?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Some policies cap the room rent they pay per day. If you take a costlier room, the insurer may cut room-linked charges, such as doctor and nursing fees, in the same proportion. Medicines, implants and tests are not cut this way."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should my family have a floater or individual policies?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A floater shares one sum insured across the family and usually costs less. Individual policies give each person their own cover, which can suit older parents. I compare both for your family."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "I have cover from my employer. Do I need my own policy?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually, yes. Employer cover ends when you leave the job, and its sum insured is often modest. A personal policy, or a super top-up on top of it, keeps you covered either way."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I move my policy to another insurer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, through portability at renewal. Apply well before your renewal date, at least 30 days ahead. Waiting periods you have already served are carried over, up to the sum insured you had."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
@@ -362,6 +425,7 @@ input:focus,select:focus{outline:3px solid var(--brass);outline-offset:1px;borde
 <main class="art"><div class="wrap">
 <p class="crumb"><a href="/">Home</a> / <a href="/#services">Services</a></p>
 <h1>Health insurance, explained before you buy</h1>
+<p class="byline">By Ankeet Bahety, IRDAI-licensed insurance agent · Updated <time datetime="2026-12-23">23 December 2026</time></p>
 
 <p class="lede">A health policy is judged on the day of a claim. I compare plans from several insurers and explain the parts that decide a claim before you pay anything.</p>
 <h2>Plans I help with</h2>
@@ -371,6 +435,14 @@ input:focus,select:focus{outline:3px solid var(--brass);outline-offset:1px;borde
 <h2>At claim time</h2>
 <p>I give you the document checklist, follow up with the insurer and explain every reply in plain words.</p>
 
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2>
+<details><summary>What is a waiting period in health insurance?</summary><p>It is the time after you buy a policy before some treatments are covered. Most illnesses are covered after 30 days and accidents from day one. Specific illnesses and pre-existing diseases have longer waiting periods, up to three years under current IRDAI rules. Your policy wording gives the exact periods.</p></details>
+<details><summary>What is a room-rent limit?</summary><p>Some policies cap the room rent they pay per day. If you take a costlier room, the insurer may cut room-linked charges, such as doctor and nursing fees, in the same proportion. Medicines, implants and tests are not cut this way.</p></details>
+<details><summary>Should my family have a floater or individual policies?</summary><p>A floater shares one sum insured across the family and usually costs less. Individual policies give each person their own cover, which can suit older parents. I compare both for your family.</p></details>
+<details><summary>I have cover from my employer. Do I need my own policy?</summary><p>Usually, yes. Employer cover ends when you leave the job, and its sum insured is often modest. A personal policy, or a super top-up on top of it, keeps you covered either way.</p></details>
+<details><summary>Can I move my policy to another insurer?</summary><p>Yes, through portability at renewal. Apply well before your renewal date, at least 30 days ahead. Waiting periods you have already served are carried over, up to the sum insured you had.</p></details>
+</section>
+<p class="related">Related: <a href="/claim-help.html">Claim rejected or delayed? Get help</a> · <a href="/group-health-insurance.html">Group health insurance for your team</a> · <a href="/health-insurance-waiting-periods.html">Waiting periods, explained</a></p>
 <div class="cta-box"><p>Free first conversation. I compare options and explain them in writing, with no pressure to buy.</p><a class="btn btn-primary" href="/#start-quote">Get a quote or free review</a></div>
 <p class="src">Ankeet Bahety, IRDAI-licensed insurance agent (life, health, general) and AMFI-registered mutual fund distributor, Kolkata, serving clients across India. Insurance is the subject matter of solicitation. General information only, not personal advice.</p>
 </div></main>

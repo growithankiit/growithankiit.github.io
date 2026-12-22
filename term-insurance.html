@@ -309,6 +309,7 @@ input:focus,select:focus{outline:3px solid var(--brass);outline-offset:1px;borde
 }
 .hub .err:empty{display:none}
 .hub .fields{gap:18px 16px}
+.byline{color:var(--muted);font-size:.95rem;margin:-4px 0 14px}.art .related{margin-top:28px;color:var(--muted)}
 </style>
 <style>
 .art{padding:120px 0 72px}.art .wrap{max-width:760px}.art h1{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;margin:10px 0 18px;text-wrap:balance}
@@ -325,19 +326,81 @@ input:focus,select:focus{outline:3px solid var(--brass);outline-offset:1px;borde
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
- "@type": "Service",
- "name": "Term insurance sized to your income and loans",
- "description": "Term insurance from several insurers, with cover sized to your income, loans and family needs. Use the free protection gap check, then get a written comparison.",
- "provider": {
-  "@type": "InsuranceAgency",
-  "name": "Ankeet Bahety",
-  "url": "https://ankeetbahety.in/"
- },
- "areaServed": {
-  "@type": "Country",
-  "name": "India"
- },
- "url": "https://ankeetbahety.in/term-insurance.html"
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://ankeetbahety.in/term-insurance.html#page",
+   "url": "https://ankeetbahety.in/term-insurance.html",
+   "name": "Term insurance sized to your income and loans",
+   "inLanguage": "en-IN",
+   "dateModified": "2026-12-23",
+   "author": {
+    "@type": "Person",
+    "name": "Ankeet Bahety",
+    "url": "https://ankeetbahety.in/#about"
+   }
+  },
+  {
+   "@type": "Service",
+   "name": "Term insurance sized to your income and loans",
+   "description": "Term insurance from several insurers, with cover sized to your income, loans and family needs. Use the free protection gap check, then get a written comparison.",
+   "provider": {
+    "@type": "InsuranceAgency",
+    "name": "Ankeet Bahety",
+    "url": "https://ankeetbahety.in/"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "India"
+   },
+   "url": "https://ankeetbahety.in/term-insurance.html"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Until what age should my term cover run?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually until your youngest child is independent and your loans are paid off, often 60 to 70. Some plans offer cover up to 85 or 99 where available."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is term insurance with return of premium worth it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It returns the base premiums you paid, usually excluding GST and riders, if you outlive the term, but it costs much more than plain term cover. I show you both prices side by side so you can decide."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I have to disclose smoking and health conditions?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Honest disclosure protects your family later, because non-disclosure is a common reason for rejected death claims."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a homemaker buy term insurance?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Some insurers offer term cover for homemakers, usually linked to the earning spouse's income or cover. I check which insurers will quote for your family."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What do nominees need to make a claim?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually the death certificate, the policy document, the nominee's ID and bank details, and medical records in some cases. I help families through the paperwork."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
@@ -362,6 +425,7 @@ input:focus,select:focus{outline:3px solid var(--brass);outline-offset:1px;borde
 <main class="art"><div class="wrap">
 <p class="crumb"><a href="/">Home</a> / <a href="/#services">Services</a></p>
 <h1>Term insurance sized to your income and loans</h1>
+<p class="byline">By Ankeet Bahety, IRDAI-licensed insurance agent · Updated <time datetime="2026-12-23">23 December 2026</time></p>
 
 <p class="lede">Term insurance pays your family a lump sum if you die during the policy term. It is the lowest-cost way to protect the people who depend on your income.</p>
 <h2>How much cover</h2>
@@ -371,6 +435,16 @@ input:focus,select:focus{outline:3px solid var(--brass);outline-offset:1px;borde
 <h2>What the insurer will ask for</h2>
 <p>ID and address proof, income proof (salary slips, Form 16 or income tax returns) and, for higher covers, a medical check-up.</p>
 
+<h2>Before you buy: a quick checklist</h2>
+<ul><li>Cover of 10 to 15 times your yearly income, plus loans still owed</li><li>A cover period that lasts until your children are independent and your loans are paid</li><li>Every health condition and tobacco use disclosed on the form</li><li>Nominees named, and told where the policy papers are</li><li>Riders only if they fill a real gap, such as accidental death</li></ul>
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2>
+<details><summary>Until what age should my term cover run?</summary><p>Usually until your youngest child is independent and your loans are paid off, often 60 to 70. Some plans offer cover up to 85 or 99 where available.</p></details>
+<details><summary>Is term insurance with return of premium worth it?</summary><p>It returns the base premiums you paid, usually excluding GST and riders, if you outlive the term, but it costs much more than plain term cover. I show you both prices side by side so you can decide.</p></details>
+<details><summary>Do I have to disclose smoking and health conditions?</summary><p>Yes. Honest disclosure protects your family later, because non-disclosure is a common reason for rejected death claims.</p></details>
+<details><summary>Can a homemaker buy term insurance?</summary><p>Some insurers offer term cover for homemakers, usually linked to the earning spouse&#39;s income or cover. I check which insurers will quote for your family.</p></details>
+<details><summary>What do nominees need to make a claim?</summary><p>Usually the death certificate, the policy document, the nominee&#39;s ID and bank details, and medical records in some cases. I help families through the paperwork.</p></details>
+</section>
+<p class="related">Related: <a href="/claim-help.html">Claim rejected or delayed? Get help</a> · <a href="/#term">Check your protection gap</a></p>
 <div class="cta-box"><p>Free first conversation. I compare options and explain them in writing, with no pressure to buy.</p><a class="btn btn-primary" href="/#start-quote">Get a quote or free review</a></div>
 <p class="src">Ankeet Bahety, IRDAI-licensed insurance agent (life, health, general) and AMFI-registered mutual fund distributor, Kolkata, serving clients across India. Insurance is the subject matter of solicitation. General information only, not personal advice.</p>
 </div></main>

@@ -309,6 +309,7 @@ input:focus,select:focus{outline:3px solid var(--brass);outline-offset:1px;borde
 }
 .hub .err:empty{display:none}
 .hub .fields{gap:18px 16px}
+.byline{color:var(--muted);font-size:.95rem;margin:-4px 0 14px}.art .related{margin-top:28px;color:var(--muted)}
 </style>
 <style>
 .art{padding:120px 0 72px}.art .wrap{max-width:760px}.art h1{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;margin:10px 0 18px;text-wrap:balance}
@@ -325,19 +326,81 @@ input:focus,select:focus{outline:3px solid var(--brass);outline-offset:1px;borde
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
- "@type": "Service",
- "name": "Motor insurance, renewed on time",
- "description": "Car, bike, commercial and electric vehicle insurance from several insurers. Add-ons such as zero depreciation and engine protection explained, and renewals before they lapse.",
- "provider": {
-  "@type": "InsuranceAgency",
-  "name": "Ankeet Bahety",
-  "url": "https://ankeetbahety.in/"
- },
- "areaServed": {
-  "@type": "Country",
-  "name": "India"
- },
- "url": "https://ankeetbahety.in/motor-insurance.html"
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://ankeetbahety.in/motor-insurance.html#page",
+   "url": "https://ankeetbahety.in/motor-insurance.html",
+   "name": "Motor insurance, renewed on time",
+   "inLanguage": "en-IN",
+   "dateModified": "2026-12-23",
+   "author": {
+    "@type": "Person",
+    "name": "Ankeet Bahety",
+    "url": "https://ankeetbahety.in/#about"
+   }
+  },
+  {
+   "@type": "Service",
+   "name": "Motor insurance, renewed on time",
+   "description": "Car, bike, commercial and electric vehicle insurance from several insurers. Add-ons such as zero depreciation and engine protection explained, and renewals before they lapse.",
+   "provider": {
+    "@type": "InsuranceAgency",
+    "name": "Ankeet Bahety",
+    "url": "https://ankeetbahety.in/"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "India"
+   },
+   "url": "https://ankeetbahety.in/motor-insurance.html"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is the difference between third-party and comprehensive cover?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Third-party cover is required by law and pays for damage or injury you cause to others. Comprehensive cover adds own-damage cover for your vehicle, such as accident, theft and fire."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is zero depreciation cover?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Without it, the insurer deducts depreciation on parts that are replaced. A zero depreciation add-on pays for those parts without the deduction, usually for newer vehicles."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is a no claim bonus?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is a discount on your own-damage premium for each claim-free year, and you keep it when you change insurer. A small claim can cost you more in lost bonus than it pays."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What should I do right after an accident?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Take photos, note the other vehicle's details, and inform the insurer before repairs start. File a police report if anyone is hurt or the vehicle is stolen."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens to my policy when I sell my vehicle?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Third-party cover passes to the buyer automatically. The buyer must apply within 14 days to transfer the own-damage cover. Ask your insurer for a no claim bonus certificate, because the bonus stays with you for your next vehicle."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
@@ -362,6 +425,7 @@ input:focus,select:focus{outline:3px solid var(--brass);outline-offset:1px;borde
 <main class="art"><div class="wrap">
 <p class="crumb"><a href="/">Home</a> / <a href="/#services">Services</a></p>
 <h1>Motor insurance, renewed on time</h1>
+<p class="byline">By Ankeet Bahety, IRDAI-licensed insurance agent · Updated <time datetime="2026-12-23">23 December 2026</time></p>
 
 <p class="lede">Third-party cover is required by law; own-damage cover protects your vehicle. I help you choose the right add-ons and renew before the policy lapses.</p>
 <h2>Vehicles I cover</h2>
@@ -371,6 +435,16 @@ input:focus,select:focus{outline:3px solid var(--brass);outline-offset:1px;borde
 <h2>Renew on time</h2>
 <p>A lapsed policy can mean an inspection before renewal and loss of your no-claim bonus. Driving without valid third-party cover is an offence.</p>
 
+<h2>Before you buy: a quick checklist</h2>
+<ul><li>Renewal date noted, so the policy never lapses</li><li>The right vehicle value (IDV) on the policy</li><li>Your no claim bonus carried over from your last policy</li><li>Add-ons that fit the vehicle&#39;s age, such as zero depreciation for newer vehicles</li><li>Policy papers or the e-policy saved on your phone</li></ul>
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Questions people ask</h2>
+<details><summary>What is the difference between third-party and comprehensive cover?</summary><p>Third-party cover is required by law and pays for damage or injury you cause to others. Comprehensive cover adds own-damage cover for your vehicle, such as accident, theft and fire.</p></details>
+<details><summary>What is zero depreciation cover?</summary><p>Without it, the insurer deducts depreciation on parts that are replaced. A zero depreciation add-on pays for those parts without the deduction, usually for newer vehicles.</p></details>
+<details><summary>What is a no claim bonus?</summary><p>It is a discount on your own-damage premium for each claim-free year, and you keep it when you change insurer. A small claim can cost you more in lost bonus than it pays.</p></details>
+<details><summary>What should I do right after an accident?</summary><p>Take photos, note the other vehicle&#39;s details, and inform the insurer before repairs start. File a police report if anyone is hurt or the vehicle is stolen.</p></details>
+<details><summary>What happens to my policy when I sell my vehicle?</summary><p>Third-party cover passes to the buyer automatically. The buyer must apply within 14 days to transfer the own-damage cover. Ask your insurer for a no claim bonus certificate, because the bonus stays with you for your next vehicle.</p></details>
+</section>
+<p class="related">Related: <a href="/claim-help.html">Claim rejected or delayed? Get help</a> · <a href="/business-insurance.html">Business insurance for shops, offices and factories</a></p>
 <div class="cta-box"><p>Free first conversation. I compare options and explain them in writing, with no pressure to buy.</p><a class="btn btn-primary" href="/#start-quote">Get a quote or free review</a></div>
 <p class="src">Ankeet Bahety, IRDAI-licensed insurance agent (life, health, general) and AMFI-registered mutual fund distributor, Kolkata, serving clients across India. Insurance is the subject matter of solicitation. General information only, not personal advice.</p>
 </div></main>
